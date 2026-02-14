@@ -1,0 +1,22 @@
+{
+  "Christmas Hero Variant": {
+    "uid": "blt923627d1d4521983",
+    "url": "/christmas-hero-variant",
+    "audienceUid": "694e6d3f6316668496874e2c"
+  },
+  "Thanksgiving Hero Variant": {
+    "uid": "bltc9a717a8088c80d6",
+    "url": "/thanksgiving-hero-variant",
+    "audienceUid": "694e6d3f6316668496874e38"
+  },
+  "Diwali Hero Variant": {
+    "uid": "bltedb842a69272b924",
+    "url": "/diwali-hero-variant",
+    "audienceUid": "694e6d410702ba5e980f34d4"
+  },
+  "Dussehra Hero Variant": {
+    "uid": "bltc40a64efd5b373ed",
+    "url": "/dussehra-hero-variant",
+    "audienceUid": "694e6d420702ba5e980f34e0"
+  }
+}
