@@ -11,7 +11,8 @@
     "publish:all": "NODE_TLS_REJECT_UNAUTHORIZED=0 node scripts/publish-all.js",
     "create:entries": "NODE_TLS_REJECT_UNAUTHORIZED=0 node scripts/create-entries.js",
     "update:singleton": "NODE_TLS_REJECT_UNAUTHORIZED=0 node scripts/update-landing-page-singleton.js",
-    "fix:landing-page": "NODE_TLS_REJECT_UNAUTHORIZED=0 node scripts/fix-landing-page.js"
+    "fix:landing-page": "NODE_TLS_REJECT_UNAUTHORIZED=0 node scripts/fix-landing-page.js",
+    "publish:home-with-refs": "NODE_TLS_REJECT_UNAUTHORIZED=0 node scripts/publish-home-with-references.js"
   },
   "dependencies": {
     "@contentstack/live-preview-utils": "^4.1.3",
